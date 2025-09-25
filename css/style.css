@@ -178,3 +178,93 @@ body{
 .row > .column-2 h2{
     font-size: 20px;
 }
+
+/* ============ Responsive ============ */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  /* Header */
+  #hashtag ul {
+    gap: 15px; /* giảm khoảng cách hashtag */
+    flex-wrap: wrap; /* cho xuống dòng */
+    font-size: 14px;
+  }
+
+  /* Menu */
+  #menu ul {
+    gap: 5%;
+    font-size: 14px;
+  }
+
+  /* Content chia cột */
+  .container {
+    gap: 20px;
+    padding: 0 20px;
+  }
+  .container .content-left {
+    flex: 6;
+  }
+  .container .content-right {
+    flex: 4;
+  }
+
+  .column-2.lk {
+    font-size: 28px;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  /* Header */
+  #header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  #logo img {
+    max-width: 200px;
+  }
+
+  #hashtag ul {
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  /* Menu */
+  #menu ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Nội dung chuyển về 1 cột */
+  .container {
+    flex-direction: column;
+    padding: 0 15px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .column-2,
+  .column-1,
+  .column-3 {
+    flex: 1 1 100%;
+  }
+
+  .column-2.lk {
+    font-size: 20px;
+  }
+
+  /* Footer */
+  #footer.container .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  #footer .column-1 img {
+    margin: 0 auto;
+  }
+}
